@@ -1,0 +1,26 @@
+.banner {
+  background: #fff3e0;
+  border: 1px solid var(--escalate);
+  color: var(--ink);
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  overflow: auto;
+  max-height: 140px;
+}
+
+.banner h2 {
+  margin: 0 0 6px;
+  color: var(--escalate);
+  font-size: 15px;
+}
+
+.banner button {
+  margin-top: 8px;
+  background: var(--ok);
+  color: #fff;
+  border: 0;
+  padding: 8px 14px;
+  font-weight: 600;
+  border-radius: 8px;
+}

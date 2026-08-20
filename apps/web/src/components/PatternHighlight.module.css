@@ -1,0 +1,15 @@
+.block {
+  font-size: 12px;
+  background: var(--bg-2);
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.block mark {
+  background: #f6e05e;
+  color: var(--ink);
+  padding: 0 2px;
+}

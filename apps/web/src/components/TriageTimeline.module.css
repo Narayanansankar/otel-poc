@@ -1,0 +1,43 @@
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.list li {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 10px;
+}
+
+.badge {
+  align-self: start;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 6px;
+  text-align: center;
+  border-radius: 4px;
+}
+
+.retry {
+  background: #ebf8ff;
+  color: var(--retry);
+}
+
+.fix {
+  background: #fefcbf;
+  color: var(--fix);
+}
+
+.escalate {
+  background: #feebc8;
+  color: var(--escalate);
+}
+
+.abort {
+  background: #fed7d7;
+  color: var(--abort);
+}

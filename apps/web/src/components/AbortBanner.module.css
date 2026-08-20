@@ -1,0 +1,14 @@
+.banner {
+  background: #fdecea;
+  border: 1px solid var(--abort);
+  color: var(--ink);
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.banner h2 {
+  margin: 0 0 6px;
+  color: var(--abort);
+  font-size: 15px;
+}

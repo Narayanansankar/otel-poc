@@ -1,0 +1,62 @@
+.wrap h2 {
+  margin: 0 0 10px;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.grid {
+  display: grid;
+  gap: 6px;
+}
+
+.grid button {
+  text-align: left;
+  background: #222a1e;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  border-radius: 4px;
+}
+
+.grid button:disabled {
+  opacity: 0.5;
+}
+
+.grid small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+.form {
+  display: grid;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.form label {
+  display: grid;
+  gap: 2px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.form input {
+  background: #0c100b;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  padding: 6px 8px;
+  border-radius: 4px;
+}
+
+.form button {
+  margin-top: 6px;
+  background: var(--ok);
+  color: #10140f;
+  border: 0;
+  padding: 8px;
+  font-weight: 600;
+}

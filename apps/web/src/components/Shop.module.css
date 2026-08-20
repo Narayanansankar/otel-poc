@@ -1,0 +1,99 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 6px;
+}
+
+.card {
+  text-align: left;
+  background: var(--bg-2);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 6px 8px;
+}
+
+.cardSelected {
+  border-color: var(--ink);
+  background: #fff;
+}
+
+.card strong {
+  display: block;
+  font-size: 12px;
+}
+
+.price {
+  display: block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+}
+
+.stock {
+  font-size: 10px;
+  margin-top: 4px;
+}
+
+.oos {
+  color: var(--abort);
+  font-weight: 600;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.form label {
+  display: grid;
+  gap: 2px;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+.form input,
+.form select {
+  background: #fff;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.form button {
+  grid-column: 1 / -1;
+  background: var(--ink);
+  color: #f7f1e6;
+  border: 0;
+  padding: 8px;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+.form button:disabled {
+  opacity: 0.45;
+}
+
+.hint {
+  font-size: 11px;
+  color: var(--muted);
+  margin: 6px 0 0;
+}
+
+.phase {
+  margin-top: 6px;
+  padding: 6px 8px;
+  background: #fff6e0;
+  border: 1px solid var(--fix);
+  border-radius: 6px;
+  font-size: 11px;
+}
