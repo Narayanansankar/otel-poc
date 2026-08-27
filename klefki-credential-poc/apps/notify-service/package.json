@@ -1,0 +1,12 @@
+{
+  "name": "notify-service",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node -r tsx/cjs src/main.ts",
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@klefki-poc/contracts": "*"
+  }
+}

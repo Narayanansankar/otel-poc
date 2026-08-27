@@ -1,0 +1,18 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: klefki-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - klefki_otel_mongo:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 10s
+
+volumes:
+  klefki_otel_mongo:

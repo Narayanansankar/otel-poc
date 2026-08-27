@@ -1,0 +1,79 @@
+:root {
+  color-scheme: light;
+  --bg: #efe7d8;
+  --bg-2: #f7f1e6;
+  --paper: #fffdf8;
+  --line: #d9cbb6;
+  --ink: #1c1712;
+  --muted: #6f6456;
+  --retry: #2b6cb0;
+  --fix: #b7791f;
+  --escalate: #c05621;
+  --abort: #c53030;
+  --ok: #276749;
+  --skip: #a09080;
+
+  --bg-primary: var(--bg);
+  --bg-secondary: var(--bg-2);
+  --bg-card: var(--paper);
+  --bg-card-hover: #fff;
+  --bg-elevated: var(--bg-2);
+  --bg-input: #fff;
+  --border-subtle: var(--line);
+  --border-focus: var(--ink);
+  --border-accent: var(--ink);
+  --text-primary: var(--ink);
+  --text-secondary: var(--muted);
+  --text-muted: var(--muted);
+  --accent-primary: var(--ink);
+  --accent-primary-hover: #000;
+  --accent-cyan: var(--retry);
+  --accent-green: var(--ok);
+  --accent-yellow: var(--fix);
+  --accent-red: var(--abort);
+  --accent-purple: var(--escalate);
+  --font-sans: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-lg: 8px;
+  --radius-xl: 8px;
+  --shadow-card: none;
+  --shadow-glow-indigo: none;
+  --shadow-glow-red: none;
+  --shadow-glow-green: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--ink);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+code,
+pre,
+.mono {
+  font-family: var(--font-mono);
+}
